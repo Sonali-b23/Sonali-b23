@@ -1,6 +1,6 @@
 # Hi, I'm Sonali 👋
 
-I'm an AI Engineer Intern in Hyderabad, building LLM agents and the integrations behind them. I studied electrical engineering and worked as an engineer before moving into AI through an M.S. in Data Science at IIIT Hyderabad.
+I'm an AI Engineer Intern in Hyderabad, building LLM agents and the integrations behind them. My background is an M.S. in Data Science at IIIT Hyderabad.
 
 I care most about one question: **how do you know the AI's output is actually right?**
 
